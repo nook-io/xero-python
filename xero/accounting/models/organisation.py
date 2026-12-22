@@ -533,6 +533,7 @@ class Organisation(BaseModel):
             "LEDGER",
             "GST_CASHBOOK",
             "NON_GST_CASHBOOK",
+            "ULTRA",
             "ULTIMATE",
             "LITE",
             "ULTIMATE_10",
